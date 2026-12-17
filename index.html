@@ -1,1 +1,339 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestro primer aniversario ❤️
+  17-12-25</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background: #f4f8ff;
+      color: #18345c;
+      text-align: center;
+    }
+
+    header {
+      min-height: 90vh;
+      padding: 70px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(140deg, #123d73, #477dbb, #ffffff);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .heart {
+      font-size: 55px;
+      color: #e63950;
+      animation: latido 1.3s infinite;
+      margin-bottom: 20px;
+    }
+
+    @keyframes latido {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    header h1 {
+      font-size: clamp(36px, 7vw, 65px);
+      margin-bottom: 20px;
+    }
+
+    header p {
+      font-size: 19px;
+      max-width: 550px;
+      line-height: 1.7;
+    }
+
+    button {
+      border: none;
+      background: #e63950;
+      color: white;
+      padding: 14px 25px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 25px;
+      transition: .3s;
+    }
+
+    button:hover {
+      background: #b91f39;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 65px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #17477e;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .intro {
+      font-size: 18px;
+      line-height: 1.9;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .divider {
+      color: #e63950;
+      font-size: 25px;
+      margin: 15px;
+    }
+
+    .memory {
+      background: white;
+      border-left: 5px solid #e63950;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 18px auto;
+      max-width: 650px;
+      box-shadow: 0 5px 18px #173d7020;
+      text-align: left;
+    }
+
+    .memory h3 {
+      color: #17477e;
+      margin-bottom: 10px;
+    }
+
+    .memory p {
+      line-height: 1.7;
+    }
+
+    .letter {
+      background: white;
+      border: 1px solid #d6e4f5;
+      border-radius: 15px;
+      padding: 20px;
+      margin: 18px auto;
+      max-width: 650px;
+      box-shadow: 0 5px 18px #173d7015;
+    }
+
+    .letter button {
+      margin-top: 12px;
+    }
+
+    .letter-content {
+      display: none;
+      text-align: left;
+      line-height: 1.9;
+      padding-top: 20px;
+      color: #334b6c;
+    }
+
+    .letter-content.open {
+      display: block;
+    }
+
+    .surprise {
+      background: #173f72;
+      color: white;
+      border-radius: 20px;
+      padding: 45px 25px;
+      margin: 30px auto;
+    }
+
+    .surprise h2 {
+      color: white;
+    }
+
+    footer {
+      background: #102f56;
+      color: white;
+      padding: 30px 15px;
+      line-height: 2;
+    }
+
+    .floating-heart {
+      position: fixed;
+      bottom: -30px;
+      color: #e63950;
+      animation: subir 6s linear forwards;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    @keyframes subir {
+      to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="heart">♥</div>
+    <h1>Feliz primer aniversario</h1>
+    <p>
+      Un año de nosotros, de momentos, sonrisas y una historia
+      que quiero seguir escribiendo contigo.
+    </p>
+    <button onclick="document.getElementById('historia').scrollIntoView()">
+      Abrir nuestra historia ♥
+    </button>
+  </header>
+
+  <section id="historia">
+    <h2>Nuestra historia</h2>
+    <div class="divider">♡ ♥ ♡</div>
+    <p class="intro">
+      Hoy celebramos algo muy especial: nuestro primer año juntos.
+      Tal vez no todo ha sido perfecto, pero cada momento ha formado
+      parte de nuestra historia. Gracias por estar aquí y por
+      compartir este camino conmigo.
+    </p>
+  </section>
+
+  <section>
+    <h2>Algunos de nuestros momentos</h2>
+
+    <div class="memory">
+      <h3>♥ El comienzo</h3>
+      <p> Esa noche del 10, que para mí era 11, estuvo llena de conversación. Donde jugabas con un cuadrito de colores JAJAJA.
+        Al principio no supe qué era, pero agradezco que me lo hayas hecho.
+        Me gustó tanto conversar contigo que llegué al punto de darte mi número.o.</p>
+    </div>
+
+    <div class="memory">
+      <h3>♥ Mis momentos favoritos contigo</h3>
+      <p>Las risas, las conversaciones y todas esas pequeñas cosas que hacen especial estar contigo.
+      Una de muchas fue que compraste un sarten por accidente, la salsa del refrigerador, verte dormir, tus ronquidos,
+        el verte peluqueaoo, etcc. </p>
+    </div>
+
+    <div class="memory">
+      <h3>♥trayectoria</h3>
+      <p>Seguimos aquí, construyendo recuerdos y aprendiendo a querernos cada día más.</p>
+      <p>Aprendí a expresarme mejor gracias a ti. Entendí que no siempre puedo sola y que hablar las cosas resuelve mucho más de lo que imagino.
+        Hay cosas que no me habría atrevido a hacer o decir sin tu empujoncito JAJAJA. Estoy muy agradecida por eso.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cartitas para ti</h2>
+    <div class="divider">💌</div>
+
+    <div class="letter">
+      <h3>Una carta para agradecerte</h3>
+      <button onclick="abrirCarta('carta1')">Abrir carta</button>
+      <div class="letter-content" id="carta1">
+        Gracias por llegar a mi vida, por los momentos que hemos
+        compartido y por todas las veces que me has hecho sonreír.
+        Aprecio mucho tenerte conmigo. Gracias por este primer año
+        y por cada detalle que hace que nuestra historia sea única.
+        Admiro mucho el gran hijo, hermano, nieto, amigo y novio que eres. Pero,
+        tambien debes de entender que no siempre hacer es merecedor, te amo por encima de muchas cosas. Tuve que
+        aprender a demostrate mi amor a pesar de que no soy asi, aprendi a ser mejor por ti, entendi que a pesar
+        de todo no siempre demostre lo que sentia y perdoname por eso. 
+        Agradezco por cada etapa copartida contigo, por como eres y fuiste conmigp. 
+        Esto es algo que jamas pense que funcionaria, bueno, mas bien no de tal manera pero bueee, si funciono
+        a la mala, pero, funciono. Te amo incondicionalmente.
+      </div>
+    </div>
+
+    <div class="letter">
+      <h3>Lo que más amo de ti</h3>
+      <button onclick="abrirCarta('carta2')">Abrir</button>
+      <div class="letter-content" id="carta2">
+        Amo tu forma de ser, tu manera de hacerme feliz y esos
+        pequeños detalles que quizá parecen simples, pero que
+        significan muchísimo para mí. Me encanta que seas tú.
+        Pero, amo tu arco en tu labios, amo esa manchita, amo tu constelación, tu amar, tu querer, tu afecto, Te amo a ti.
+      </div>
+    </div>
+
+    <div class="letter">
+      <h3>Para los días difíciles</h3>
+      <button onclick="abrirCarta('carta3')">Abrir</button>
+      <div class="letter-content" id="carta3">
+        Quiero que recuerdes que incluso en los días complicados
+        eres alguien muy importante para mí. No necesitamos ser
+        perfectos; quiero que sigamos aprendiendo, hablando y
+        creciendo juntos. No olvides que conmigo tienes tambien una amiga, que quizas
+        no sepa que responder al instante pero, lo hare. Perdon si conmigo no te sientes escuchado, pero,
+        lo intento. Aunque eh de admitir que aun recuerdo cuando me dijiste que hablar conmigo se sentia 
+        como hablar con la pared. Intento mucho por ti, pero, entiendo que no seamos capaces
+        de entender de la misma manera, eso es lo que nos hace perfectos. Te amo y
+        no estas solo, estas conmigo y siempre, siempre puedes hacerme saber lo mal
+        y lo bien que te sintes.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="surprise">
+      <h2>Y todavía nos queda mucho por vivir...</h2>
+      <p>
+        Este es solamente el primer capítulo de nuestra historia.
+        Espero que vengan muchísimos más momentos, abrazos,
+        aventuras y aniversarios.
+      </p>
+      <button onclick="mostrarSorpresa()">Tengo algo más que decirte ❤️</button>
+      <p id="sorpresa" style="display:none; margin-top:25px; line-height:2;">
+        Te elegiría una y otra vez sobre encima de cualquier hombre. Gracias por nuestro primer año lleno de tus
+        paciencias, de tu amor, tus enojos, tus frustaciones y esas cosas que hacen que lo
+        nuestro sea entetenido.
+        Te amo. ♥
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    Hecho con mucho amor, para nosotros. ♥
+    <br>
+    Nuestro primer aniversario · 17 de diciembre de 2026
+  </footer>
+
+  <script>
+    function abrirCarta(id) {
+      document.getElementById(id).classList.toggle("open");
+    }
+
+    function mostrarSorpresa() {
+      document.getElementById("sorpresa").style.display = "block";
+    }
+
+    function crearCorazon() {
+      const corazon = document.createElement("div");
+      corazon.className = "floating-heart";
+      corazon.innerHTML = "♥";
+      corazon.style.left = Math.random() * 100 + "vw";
+      corazon.style.fontSize = (15 + Math.random() * 20) + "px";
+      document.body.appendChild(corazon);
+
+      setTimeout(() => corazon.remove(), 6000);
+    }
+
+    setInterval(crearCorazon, 900);
+  </script>
+
+</body>
+</html>
+
