@@ -2,149 +2,365 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nuestro primer aniversario ❤️</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestro primer aniversario ❤️</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<style>
+* {
+  box-sizing: border-box;
+}
 
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: linear-gradient(145deg, #06132f, #102b55, #07152e);
-      color: white;
-      font-family: Georgia, serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 25px;
-      text-align: center;
-      overflow: hidden;
-    }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(145deg, #06132f, #102b55, #07152e);
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+}
 
-    .pagina {
-      width: 100%;
-      max-width: 750px;
-      padding: 55px 30px;
-      border: 1px solid rgba(255,255,255,0.25);
-      border-radius: 25px;
-      background: rgba(255,255,255,0.06);
-      box-shadow: 0 0 45px rgba(0,0,0,0.3);
-      animation: aparecer 1.2s ease;
-    }
+.pagina {
+  display: none;
+  min-height: 100vh;
+  padding: 35px 20px;
+  align-items: center;
+  justify-content: center;
+}
 
-    .fecha {
-      color: #ff8296;
-      letter-spacing: 4px;
-      font-size: 13px;
-    }
+.pagina.activa {
+  display: flex;
+  animation: aparecer 0.7s ease;
+}
 
-    .corazon {
-      color: #ff526d;
-      font-size: 45px;
-      margin: 25px 0;
-      animation: latir 1.5s infinite;
-    }
+.contenido {
+  width: 100%;
+  max-width: 750px;
+  padding: 45px 30px;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 24px;
+  background: rgba(255,255,255,0.06);
+  box-shadow: 0 0 40px rgba(0,0,0,0.3);
+}
 
-    h1 {
-      font-size: clamp(35px, 7vw, 55px);
-      line-height: 1.2;
-      margin: 20px 0;
-    }
+.etiqueta {
+  color: #ff8296;
+  letter-spacing: 4px;
+  font-size: 13px;
+}
 
-    .subtitulo {
-      font-size: 18px;
-      line-height: 1.9;
-      color: #dce7ff;
-      max-width: 550px;
-      margin: 25px auto;
-    }
+h1 {
+  font-size: clamp(32px, 7vw, 50px);
+  line-height: 1.3;
+  margin: 25px 0;
+}
 
-    .decoracion {
-      color: #ff8296;
-      font-size: 22px;
-      letter-spacing: 12px;
-      margin: 30px 0;
-    }
+h2 {
+  font-size: clamp(25px, 5vw, 35px);
+  color: white;
+  margin: 25px 0;
+}
 
-    .boton {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 15px 32px;
-      border-radius: 35px;
-      background: #e94d68;
-      color: white;
-      text-decoration: none;
-      font-size: 16px;
-      transition: 0.3s;
-    }
+.corazon {
+  color: #ff526d;
+  font-size: 38px;
+  margin: 20px;
+}
 
-    .boton:hover {
-      background: white;
-      color: #102b55;
-      transform: translateY(-4px);
-    }
+.texto {
+  font-size: 18px;
+  line-height: 2;
+  color: #e2eaff;
+  margin: 25px 0;
+  white-space: pre-line;
+  text-align: left;
+}
 
-    .firma {
-      color: #ff9aab;
-      margin-top: 35px;
-      font-style: italic;
-      font-size: 15px;
-    }
+.inicio-texto {
+  text-align: center;
+}
 
-    @keyframes latir {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.2); }
-    }
+.botones {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
+}
 
-    @keyframes aparecer {
-      from {
-        opacity: 0;
-        transform: translateY(20px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-  </style>
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 14px 27px;
+  background: #e94d68;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+  color: #102b55;
+  transform: translateY(-3px);
+}
+
+.anterior {
+  background: transparent;
+  border: 1px solid white;
+}
+
+.firma {
+  color: #ff9aab;
+  font-style: italic;
+  margin-top: 35px;
+}
+
+.estrellas {
+  color: #ff8296;
+  letter-spacing: 12px;
+  font-size: 22px;
+  margin: 30px 0;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <main class="pagina">
-
-    <div class="fecha">17 · 12 · 2026</div>
-
+<!-- PÁGINA 1: INICIO -->
+<section class="pagina activa">
+  <main class="contenido">
+    <div class="etiqueta">17 · 12 · 2026</div>
     <div class="corazon">♥</div>
 
     <h1>Nuestro primer aniversario</h1>
 
-    <p class="subtitulo">
+    <p class="texto inicio-texto">
       Un año de nosotros, de momentos, sonrisas y una historia
       que quiero seguir escribiendo contigo.
     </p>
 
-    <div class="decoracion">✦ ✧ ✦</div>
+    <div class="estrellas">✦ ✧ ✦</div>
 
-    <p class="subtitulo">
+    <p class="texto inicio-texto">
       Hoy celebramos algo muy especial: nuestro primer año juntos.
       Tal vez no todo ha sido perfecto, pero cada momento ha formado
       parte de nuestra historia. Gracias por estar aquí y por
       compartir este camino conmigo.
     </p>
 
-    <a class="boton" href="comienzo.html">Comenzar nuestra historia ♥</a>
+    <div class="botones">
+      <button onclick="ir(1)">Comenzar nuestra historia ♥</button>
+    </div>
 
     <p class="firma">Una historia, dos personas y muchos recuerdos.</p>
-
   </main>
+</section>
+
+<!-- PÁGINA 2: EL COMIENZO -->
+<section class="pagina">
+  <main class="contenido">
+    <div class="etiqueta">CAPÍTULO 01</div>
+    <div class="corazon">♥</div>
+    <h1>El comienzo</h1>
+
+    <p class="texto">
+      Esa noche del 10, que para mí era 11, estuvo llena de conversación. Donde jugabas con un cuadrito de colores JAJAJA.
+      Al principio no supe qué era, pero agradezco que me lo hayas hecho.
+      Me gustó tanto conversar contigo que llegué al punto de darte mi número.o.
+    </p>
+
+    <div class="estrellas">✦ ✧ ✦</div>
+
+    <div class="botones">
+      <button class="anterior" onclick="ir(0)">← Anterior</button>
+      <button onclick="ir(2)">Siguiente →</button>
+    </div>
+  </main>
+</section>
+
+<!-- PÁGINA 3: MOMENTOS -->
+<section class="pagina">
+  <main class="contenido">
+    <div class="etiqueta">CAPÍTULO 02</div>
+    <div class="corazon">♥</div>
+    <h1>Mis momentos favoritos contigo</h1>
+
+    <p class="texto">
+      Las risas, las conversaciones y todas esas pequeñas cosas que hacen especial estar contigo.
+      Una de muchas fue que compraste un sarten por accidente, la salsa del refrigerador, verte dormir, tus ronquidos,
+      el verte peluqueaoo, etcc.
+    </p>
+
+    <div class="estrellas">✦ ✧ ✦</div>
+
+    <div class="botones">
+      <button class="anterior" onclick="ir(1)">← Anterior</button>
+      <button onclick="ir(3)">Siguiente →</button>
+    </div>
+  </main>
+</section>
+
+<!-- PÁGINA 4: TRAYECTORIA -->
+<section class="pagina">
+  <main class="contenido">
+    <div class="etiqueta">CAPÍTULO 03</div>
+    <div class="corazon">♥</div>
+    <h1>Trayectoria</h1>
+
+    <p class="texto">
+      Seguimos aquí, construyendo recuerdos y aprendiendo a querernos cada día más.
+    </p>
+
+    <p class="texto">
+      Aprendí a expresarme mejor gracias a ti. Entendí que no siempre puedo sola y que hablar las cosas resuelve mucho más de lo que imagino.
+      Hay cosas que no me habría atrevido a hacer o decir sin tu empujoncito JAJAJA. Estoy muy agradecida por eso.
+    </p>
+
+    <div class="estrellas">✦ ✧ ✦</div>
+
+    <div class="botones">
+      <button class="anterior" onclick="ir(2)">← Anterior</button>
+      <button onclick="ir(4)">Siguiente →</button>
+    </div>
+  </main>
+</section>
+
+<!-- PÁGINA 5: CARTA -->
+<section class="pagina">
+  <main class="contenido">
+    <div class="etiqueta">CAPÍTULO 04</div>
+    <div class="corazon">♥</div>
+    <h1>Una carta para agradecerte</h1>
+
+    <p class="texto">Gracias por llegar a mi vida, por los momentos que hemos
+compartido y por todas las veces que me has hecho sonreír.
+Aprecio mucho tenerte conmigo. Gracias por este primer año
+y por cada detalle que hace que nuestra historia sea única.
+Admiro mucho el gran hijo, hermano, nieto, amigo y novio que eres. Pero,
+tambien debes de entender que no siempre hacer es merecedor, te amo por encima de muchas cosas. Tuve que
+aprender a demostrate mi amor a pesar de que no soy asi, aprendi a ser mejor por ti, entendi que a pesar
+de todo no siempre demostre lo que sentia y perdoname por eso. 
+Agradezco por cada etapa copartida contigo, por como eres y fuiste conmigp. 
+Esto es algo que jamas pense que funcionaria, bueno, mas bien no de tal manera pero bueee, si funciono
+a la mala, pero, funciono. Te amo incondicionalmente.</p>
+
+    <div class="estrellas">✦ ✧ ✦</div>
+
+    <div class="botones">
+      <button class="anterior" onclick="ir(3)">← Anterior</button>
+      <button onclick="ir(5)">Siguiente →</button>
+    </div>
+  </main>
+</section>
+
+<!-- PÁGINA 6: LO QUE AMO -->
+<section class="pagina">
+  <main class="contenido">
+    <div class="etiqueta">CAPÍTULO 05</div>
+    <div class="corazon">♥</div>
+    <h1>Lo que más amo de ti</h1>
+
+    <p class="texto">
+      Amo tu forma de ser, tu manera de hacerme feliz y esos
+      pequeños detalles que quizá parecen simples, pero que
+      significan muchísimo para mí. Me encanta que seas tú.
+      Pero, amo tu arco en tu labios, amo esa manchita, amo tu constelación, tu amar, tu querer, tu afecto, Te amo a ti.
+    </p>
+
+    <div class="estrellas">✦ ✧ ✦</div>
+
+    <div class="botones">
+      <button class="anterior" onclick="ir(4)">← Anterior</button>
+      <button onclick="ir(6)">Siguiente →</button>
+    </div>
+  </main>
+</section>
+
+<!-- PÁGINA 7: DÍAS DIFÍCILES -->
+<section class="pagina">
+  <main class="contenido">
+    <div class="etiqueta">CAPÍTULO 06</div>
+    <div class="corazon">♥</div>
+    <h1>Para los días difíciles</h1>
+
+    <p class="texto">
+      Quiero que recuerdes que incluso en los días complicados
+      eres alguien muy importante para mí. No necesitamos ser
+      perfectos; quiero que sigamos aprendiendo, hablando y
+      creciendo juntos. No olvides que conmigo tienes tambien una amiga, que quizas
+      no sepa que responder al instante pero, lo hare. Perdon si conmigo no te sientes escuchado, pero,
+      lo intento. Aunque eh de admitir que aun recuerdo cuando me dijiste que hablar conmigo se sentia
+      como hablar con la pared. Intento mucho por ti, pero, entiendo que no seamos capaces
+      de entender de la misma manera, eso es lo que nos hace perfectos. Te amo y
+      no estas solo, estas conmigo y siempre, siempre puedes hacerme saber lo mal
+      y lo bien que te sintes.
+    </p>
+
+    <div class="estrellas">✦ ✧ ✦</div>
+
+    <div class="botones">
+      <button class="anterior" onclick="ir(5)">← Anterior</button>
+      <button onclick="ir(7)">Siguiente →</button>
+    </div>
+  </main>
+</section>
+
+<!-- PÁGINA 8: FINAL -->
+<section class="pagina">
+  <main class="contenido">
+    <div class="etiqueta">CAPÍTULO FINAL</div>
+    <div class="corazon">♥</div>
+
+    <h1>Y todavía nos queda mucho por vivir...</h1>
+
+    <p class="texto">
+      Este es solamente el primer capítulo de nuestra historia.
+      Espero que vengan muchísimos más momentos, abrazos,
+      aventuras y aniversarios.
+    </p>
+
+    <p class="texto">
+      Te elegiría una y otra vez sobre encima de cualquier hombre. Gracias por nuestro primer año lleno de tus
+      paciencias, de tu amor, tus enojos, tus frustaciones y esas cosas que hacen que lo
+      nuestro sea entetenido.
+      Te amo. ♥
+    </p>
+
+    <div class="estrellas">✦ ✧ ✦</div>
+
+    <p class="firma">Hecho con mucho amor, para nosotros. ♥</p>
+    <p class="texto">Nuestro primer aniversario · 17 de diciembre de 2026</p>
+
+    <div class="botones">
+      <button class="anterior" onclick="ir(6)">← Anterior</button>
+      <button onclick="ir(0)">Volver al inicio ♥</button>
+    </div>
+  </main>
+</section>
+
+<script>
+function ir(numero) {
+  const paginas = document.querySelectorAll(".pagina");
+
+  paginas.forEach((pagina, indice) => {
+    pagina.classList.toggle("activa", indice === numero);
+  });
+
+  window.scrollTo(0, 0);
+}
+</script>
 
 </body>
 </html>
-
-
-
