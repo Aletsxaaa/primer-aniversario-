@@ -4,598 +4,147 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nuestro primer aniversario ❤️
-  17-12-25</title>
+  <title>Nuestro primer aniversario ❤️</title>
 
   <style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500&display=swap');
+    * {
+      box-sizing: border-box;
+    }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(145deg, #06132f, #102b55, #07152e);
+      color: white;
+      font-family: Georgia, serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px;
+      text-align: center;
+      overflow: hidden;
+    }
 
-html {
-  scroll-behavior: smooth;
-}
+    .pagina {
+      width: 100%;
+      max-width: 750px;
+      padding: 55px 30px;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 25px;
+      background: rgba(255,255,255,0.06);
+      box-shadow: 0 0 45px rgba(0,0,0,0.3);
+      animation: aparecer 1.2s ease;
+    }
 
-body {
-  font-family: 'Montserrat', sans-serif;
-  background: #071629;
-  color: #f5f8ff;
-  text-align: center;
-  overflow-x: hidden;
-}
+    .fecha {
+      color: #ff8296;
+      letter-spacing: 4px;
+      font-size: 13px;
+    }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  background-image:
-    radial-gradient(white 1px, transparent 1px),
-    radial-gradient(#9fc7ff 1px, transparent 1px);
-  background-size: 75px 75px, 120px 120px;
-  background-position: 0 0, 35px 45px;
-  opacity: .32;
-  animation: cielo 15s linear infinite;
-}
+    .corazon {
+      color: #ff526d;
+      font-size: 45px;
+      margin: 25px 0;
+      animation: latir 1.5s infinite;
+    }
 
-@keyframes cielo {
-  from { background-position: 0 0, 35px 45px; }
-  to { background-position: 75px 75px, 155px 165px; }
-}
+    h1 {
+      font-size: clamp(35px, 7vw, 55px);
+      line-height: 1.2;
+      margin: 20px 0;
+    }
 
-/* PORTADA */
+    .subtitulo {
+      font-size: 18px;
+      line-height: 1.9;
+      color: #dce7ff;
+      max-width: 550px;
+      margin: 25px auto;
+    }
 
-header {
-  min-height: 100vh;
-  padding: 100px 20px 70px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  background:
-    radial-gradient(ellipse at center, #214b78 0%, #102c4c 40%, #071629 80%);
-  color: white;
-  position: relative;
-  overflow: hidden;
-  z-index: 1;
-}
+    .decoracion {
+      color: #ff8296;
+      font-size: 22px;
+      letter-spacing: 12px;
+      margin: 30px 0;
+    }
 
-header::before,
-header::after {
-  content: "✧";
-  position: absolute;
-  color: #e16a7e;
-  font-size: 90px;
-  opacity: .5;
-}
+    .boton {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 32px;
+      border-radius: 35px;
+      background: #e94d68;
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      transition: 0.3s;
+    }
 
-header::before {
-  top: 18%;
-  left: 12%;
-}
+    .boton:hover {
+      background: white;
+      color: #102b55;
+      transform: translateY(-4px);
+    }
 
-header::after {
-  bottom: 15%;
-  right: 12%;
-}
+    .firma {
+      color: #ff9aab;
+      margin-top: 35px;
+      font-style: italic;
+      font-size: 15px;
+    }
 
-.heart {
-  font-size: 65px;
-  color: #e65b73;
-  animation: latido 1.5s infinite;
-  margin-bottom: 25px;
-  text-shadow: 0 0 25px #e63950;
-}
+    @keyframes latir {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
 
-@keyframes latido {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.17); }
-}
-
-header h1 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(48px, 8vw, 85px);
-  font-weight: 400;
-  margin-bottom: 25px;
-  letter-spacing: 2px;
-}
-
-header p {
-  font-size: 14px;
-  max-width: 550px;
-  line-height: 2;
-  color: #d5e4f8;
-  font-weight: 300;
-}
-
-/* BOTONES */
-
-button {
-  border: 1px solid #e16a7e;
-  background: #b93450;
-  color: white;
-  padding: 14px 27px;
-  border-radius: 3px;
-  font-size: 12px;
-  letter-spacing: 1.5px;
-  cursor: pointer;
-  transition: .35s;
-}
-
-button:hover {
-  background: #e16a7e;
-  box-shadow: 0 0 25px #e16a7e66;
-  transform: translateY(-4px);
-}
-
-header button {
-  margin-top: 40px;
-}
-
-/* SECCIONES */
-
-section {
-  padding: 100px 22px;
-  max-width: 1000px;
-  margin: auto;
-  position: relative;
-  z-index: 1;
-}
-
-h2 {
-  font-family: 'Cormorant Garamond', serif;
-  color: #eaf2ff;
-  font-size: clamp(38px, 6vw, 55px);
-  font-weight: 400;
-  margin-bottom: 25px;
-}
-
-.section-label {
-  color: #e16a7e;
-  font-size: 10px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  text-align: center;
-  margin-bottom: 15px;
-}
-
-.intro {
-  font-size: 14px;
-  line-height: 2.2;
-  max-width: 700px;
-  margin: auto;
-  color: #c3d5ec;
-  font-weight: 300;
-}
-
-.divider {
-  color: #e16a7e;
-  font-size: 28px;
-  margin: 25px;
-  letter-spacing: 10px;
-}
-
-/* CONSTELACIÓN */
-
-.sky-map {
-  max-width: 700px;
-  margin: 45px auto 15px;
-  padding: 20px;
-  background: radial-gradient(ellipse, #17395e, #091a2e 75%);
-  border: 1px solid #294c70;
-  border-radius: 12px;
-  box-shadow: 0 0 45px #32649b22;
-}
-
-.sky-map svg {
-  display: block;
-  width: 100%;
-  overflow: visible;
-}
-
-.sky-map circle {
-  animation: estrella 2.5s ease-in-out infinite alternate;
-}
-
-@keyframes estrella {
-  from { opacity: .45; }
-  to { opacity: 1; }
-}
-
-.constellation-note {
-  color: #e9a0af;
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 22px;
-  font-style: italic;
-  margin-top: 20px;
-}
-
-/* RECUERDOS */
-
-.memory {
-  background: linear-gradient(145deg, #122e4e, #0c2038);
-  border: 1px solid #294c70;
-  border-left: 3px solid #df566e;
-  border-radius: 4px;
-  padding: 32px;
-  margin: 25px auto;
-  max-width: 700px;
-  box-shadow: 0 12px 35px #00000035;
-  text-align: left;
-  transition: .4s;
-  position: relative;
-}
-
-.memory:hover {
-  transform: translateY(-5px);
-  border-color: #e16a7e;
-  box-shadow: 0 15px 35px #d94b6020;
-}
-
-.memory h3 {
-  color: #f1b0bd;
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 28px;
-  font-weight: 500;
-  margin-bottom: 17px;
-}
-
-.memory p {
-  line-height: 2;
-  font-size: 13px;
-  color: #d1dff0;
-  font-weight: 300;
-}
-
-/* CARTAS */
-
-.letter {
-  background: linear-gradient(145deg, #f8faff, #e4edfa);
-  border: 1px solid #d4e1f3;
-  border-radius: 5px;
-  padding: 30px;
-  margin: 25px auto;
-  max-width: 700px;
-  box-shadow: 0 12px 35px #00000030;
-  color: #17375d;
-  transition: .4s;
-}
-
-.letter:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 15px 35px #e16a7e25;
-}
-
-.letter h3 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 29px;
-  font-weight: 600;
-  color: #153b68;
-}
-
-.letter button {
-  margin-top: 20px;
-}
-
-.letter-content {
-  display: none;
-  text-align: left;
-  line-height: 2.1;
-  padding: 25px 5px 5px;
-  color: #294462;
-  font-size: 13px;
-  border-top: 1px solid #d6e1ef;
-  margin-top: 25px;
-}
-
-.letter-content.open {
-  display: block;
-  animation: aparecer .6s ease;
-}
-
-@keyframes aparecer {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-/* SORPRESA */
-
-.surprise {
-  background:
-    radial-gradient(ellipse at top, #244c78, #102b4b 60%, #0a1d33);
-  border: 1px solid #49698d;
-  color: white;
-  border-radius: 5px;
-  padding: 65px 30px;
-  margin: 30px auto;
-  box-shadow: 0 15px 45px #00000040;
-}
-
-.surprise h2 {
-  color: #fff;
-}
-
-.surprise p {
-  line-height: 2;
-  color: #d8e5f5;
-  font-size: 14px;
-}
-
-/* CORAZONES */
-
-.floating-heart {
-  position: fixed;
-  bottom: -30px;
-  color: #e16a7e;
-  animation: subir 7s linear forwards;
-  pointer-events: none;
-  z-index: 5;
-  text-shadow: 0 0 10px #e16a7e;
-}
-
-@keyframes subir {
-  to {
-    transform: translateY(-110vh) rotate(360deg);
-    opacity: 0;
-  }
-}
-
-/* PIE DE PÁGINA */
-
-footer {
-  position: relative;
-  z-index: 1;
-  background: #061323;
-  border-top: 1px solid #294565;
-  color: #b9cce4;
-  padding: 40px 15px;
-  line-height: 2.2;
-  font-size: 11px;
-  letter-spacing: 1px;
-}
-
-/* CELULARES */
-
-@media (max-width: 600px) {
-  section {
-    padding: 75px 18px;
-  }
-
-  .memory {
-    padding: 25px;
-  }
-
-  .letter {
-    padding: 25px 20px;
-  }
-
-  .surprise {
-    padding: 45px 20px;
-  }
-
-  .sky-map {
-    padding: 8px;
-  }
-}
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
   </style>
 </head>
 
 <body>
 
-  <header>
-    <div class="heart">♥</div>
-    <h1>Feliz primer aniversario</h1>
-    <p>
+  <main class="pagina">
+
+    <div class="fecha">17 · 12 · 2026</div>
+
+    <div class="corazon">♥</div>
+
+    <h1>Nuestro primer aniversario</h1>
+
+    <p class="subtitulo">
       Un año de nosotros, de momentos, sonrisas y una historia
       que quiero seguir escribiendo contigo.
     </p>
-    <button onclick="document.getElementById('historia').scrollIntoView()">
-      Abrir nuestra historia ♥
-    </button>
-  </header>
 
-  <section id="constelacion">
-    <div class="section-label">Nuestro pequeño universo</div>
-    <h2>Escrito en las estrellas</h2>
-    <div class="divider">✧ ♡ ✧</div>
-    <p class="intro">
-      Hay conexiones que parecen pequeñas coincidencias,
-      pero terminan convirtiéndose en algo extraordinario.
-    </p>
+    <div class="decoracion">✦ ✧ ✦</div>
 
-    <div class="sky-map">
-      <svg viewBox="0 0 600 340" role="img"
-           aria-label="Constelación de estrellas conectadas">
-        <defs>
-          <filter id="glow">
-            <feGaussianBlur stdDeviation="4" result="blur"/>
-            <feMerge>
-              <feMergeNode in="blur"/>
-              <feMergeNode in="SourceGraphic"/>
-            </feMerge>
-          </filter>
-        </defs>
-
-        <g fill="none" stroke="#9ebfe9" stroke-width="1.2"
-           stroke-dasharray="4 7" opacity=".8">
-          <path d="M90 170 L170 80 L270 120 L360 55 L440 145 L520 100"/>
-          <path d="M170 80 L205 230 L340 270 L440 145"/>
-          <path d="M270 120 L340 270 L520 100"/>
-        </g>
-
-        <g fill="#fff" filter="url(#glow)">
-          <circle cx="90" cy="170" r="4"/>
-          <circle cx="170" cy="80" r="5"/>
-          <circle cx="270" cy="120" r="4"/>
-          <circle cx="360" cy="55" r="5"/>
-          <circle cx="440" cy="145" r="6"/>
-          <circle cx="520" cy="100" r="4"/>
-          <circle cx="205" cy="230" r="4"/>
-          <circle cx="340" cy="270" r="5"/>
-        </g>
-
-        <g fill="#e16a7e" filter="url(#glow)">
-          <circle cx="440" cy="145" r="9"/>
-        </g>
-
-        <g fill="#dceaff" font-family="Georgia, serif" font-size="13">
-          <text x="70" y="195">El inicio</text>
-          <text x="140" y="58">Nosotros</text>
-          <text x="245" y="100">Momentos</text>
-          <text x="335" y="30">Recuerdos</text>
-          <text x="455" y="165">♥</text>
-          <text x="490" y="78">Siempre</text>
-          <text x="165" y="255">Aprender</text>
-          <text x="315" y="300">Juntos</text>
-        </g>
-      </svg>
-    </div>
-
-    <p class="constellation-note">
-      Dos caminos, un mismo cielo. ♡
-    </p>
-  </section>
-
-  <section id="historia">
-    <h2>Nuestra historia</h2>
-    <div class="divider">♡ ♥ ♡</div>
-    <p class="intro">
+    <p class="subtitulo">
       Hoy celebramos algo muy especial: nuestro primer año juntos.
       Tal vez no todo ha sido perfecto, pero cada momento ha formado
       parte de nuestra historia. Gracias por estar aquí y por
       compartir este camino conmigo.
     </p>
-  </section>
 
-  <section>
-    <h2>Algunos de nuestros momentos</h2>
+    <a class="boton" href="comienzo.html">Comenzar nuestra historia ♥</a>
 
-    <div class="memory">
-      <h3>♥ El comienzo</h3>
-      <p> Esa noche del 10, que para mí era 11, estuvo llena de conversación. Donde jugabas con un cuadrito de colores JAJAJA.
-        Al principio no supe qué era, pero agradezco que me lo hayas hecho.
-        Me gustó tanto conversar contigo que llegué al punto de darte mi número.o.</p>
-    </div>
+    <p class="firma">Una historia, dos personas y muchos recuerdos.</p>
 
-    <div class="memory">
-      <h3>♥ Mis momentos favoritos contigo</h3>
-      <p>Las risas, las conversaciones y todas esas pequeñas cosas que hacen especial estar contigo.
-      Una de muchas fue que compraste un sarten por accidente, la salsa del refrigerador, verte dormir, tus ronquidos,
-        el verte peluqueaoo, etcc. </p>
-    </div>
-
-    <div class="memory">
-      <h3>♥trayectoria</h3>
-      <p>Seguimos aquí, construyendo recuerdos y aprendiendo a querernos cada día más.</p>
-      <p>Aprendí a expresarme mejor gracias a ti. Entendí que no siempre puedo sola y que hablar las cosas resuelve mucho más de lo que imagino.
-        Hay cosas que no me habría atrevido a hacer o decir sin tu empujoncito JAJAJA. Estoy muy agradecida por eso.</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>Cartitas para ti</h2>
-    <div class="divider">💌</div>
-
-    <div class="letter">
-      <h3>Una carta para agradecerte</h3>
-      <button onclick="abrirCarta('carta1')">Abrir carta</button>
-      <div class="letter-content" id="carta1">
-        Gracias por llegar a mi vida, por los momentos que hemos
-        compartido y por todas las veces que me has hecho sonreír.
-        Aprecio mucho tenerte conmigo. Gracias por este primer año
-        y por cada detalle que hace que nuestra historia sea única.
-        Admiro mucho el gran hijo, hermano, nieto, amigo y novio que eres. Pero,
-        tambien debes de entender que no siempre hacer es merecedor, te amo por encima de muchas cosas. Tuve que
-        aprender a demostrate mi amor a pesar de que no soy asi, aprendi a ser mejor por ti, entendi que a pesar
-        de todo no siempre demostre lo que sentia y perdoname por eso. 
-        Agradezco por cada etapa copartida contigo, por como eres y fuiste conmigp. 
-        Esto es algo que jamas pense que funcionaria, bueno, mas bien no de tal manera pero bueee, si funciono
-        a la mala, pero, funciono. Te amo incondicionalmente.
-      </div>
-    </div>
-
-    <div class="letter">
-      <h3>Lo que más amo de ti</h3>
-      <button onclick="abrirCarta('carta2')">Abrir</button>
-      <div class="letter-content" id="carta2">
-        Amo tu forma de ser, tu manera de hacerme feliz y esos
-        pequeños detalles que quizá parecen simples, pero que
-        significan muchísimo para mí. Me encanta que seas tú.
-        Pero, amo tu arco en tu labios, amo esa manchita, amo tu constelación, tu amar, tu querer, tu afecto, Te amo a ti.
-      </div>
-    </div>
-
-    <div class="letter">
-      <h3>Para los días difíciles</h3>
-      <button onclick="abrirCarta('carta3')">Abrir</button>
-      <div class="letter-content" id="carta3">
-        Quiero que recuerdes que incluso en los días complicados
-        eres alguien muy importante para mí. No necesitamos ser
-        perfectos; quiero que sigamos aprendiendo, hablando y
-        creciendo juntos. No olvides que conmigo tienes tambien una amiga, que quizas
-        no sepa que responder al instante pero, lo hare. Perdon si conmigo no te sientes escuchado, pero,
-        lo intento. Aunque eh de admitir que aun recuerdo cuando me dijiste que hablar conmigo se sentia 
-        como hablar con la pared. Intento mucho por ti, pero, entiendo que no seamos capaces
-        de entender de la misma manera, eso es lo que nos hace perfectos. Te amo y
-        no estas solo, estas conmigo y siempre, siempre puedes hacerme saber lo mal
-        y lo bien que te sintes.
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="surprise">
-      <h2>Y todavía nos queda mucho por vivir...</h2>
-      <p>
-        Este es solamente el primer capítulo de nuestra historia.
-        Espero que vengan muchísimos más momentos, abrazos,
-        aventuras y aniversarios.
-      </p>
-      <button onclick="mostrarSorpresa()">Tengo algo más que decirte ❤️</button>
-      <p id="sorpresa" style="display:none; margin-top:25px; line-height:2;">
-        Te elegiría una y otra vez sobre encima de cualquier hombre. Gracias por nuestro primer año lleno de tus
-        paciencias, de tu amor, tus enojos, tus frustaciones y esas cosas que hacen que lo
-        nuestro sea entetenido.
-        Te amo. ♥
-      </p>
-    </div>
-  </section>
-
-  <footer>
-    Hecho con mucho amor, para nosotros. ♥
-    <br>
-    Nuestro primer aniversario · 17 de diciembre de 2026
-  </footer>
-
-  <script>
-    function abrirCarta(id) {
-      document.getElementById(id).classList.toggle("open");
-    }
-
-    function mostrarSorpresa() {
-      document.getElementById("sorpresa").style.display = "block";
-    }
-
-    function crearCorazon() {
-      const corazon = document.createElement("div");
-      corazon.className = "floating-heart";
-      corazon.innerHTML = "♥";
-      corazon.style.left = Math.random() * 100 + "vw";
-      corazon.style.fontSize = (15 + Math.random() * 20) + "px";
-      document.body.appendChild(corazon);
-
-      setTimeout(() => corazon.remove(), 6000);
-    }
-
-    setInterval(crearCorazon, 900);
-  </script>
+  </main>
 
 </body>
 </html>
+
 
 
