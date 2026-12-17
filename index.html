@@ -8,7 +8,6 @@
   17-12-25</title>
 
   <style>
-   
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500&display=swap');
 
 * {
@@ -28,8 +27,6 @@ body {
   text-align: center;
   overflow-x: hidden;
 }
-
-/* ESTRELLAS Y FONDO */
 
 body::before {
   content: "";
@@ -116,10 +113,6 @@ header p {
   font-weight: 300;
 }
 
-header button {
-  margin-top: 40px;
-}
-
 /* BOTONES */
 
 button {
@@ -140,6 +133,10 @@ button:hover {
   transform: translateY(-4px);
 }
 
+header button {
+  margin-top: 40px;
+}
+
 /* SECCIONES */
 
 section {
@@ -156,6 +153,15 @@ h2 {
   font-size: clamp(38px, 6vw, 55px);
   font-weight: 400;
   margin-bottom: 25px;
+}
+
+.section-label {
+  color: #e16a7e;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 15px;
 }
 
 .intro {
@@ -371,8 +377,11 @@ footer {
   .surprise {
     padding: 45px 20px;
   }
-}
 
+  .sky-map {
+    padding: 8px;
+  }
+}
   </style>
 </head>
 
@@ -389,6 +398,68 @@ footer {
       Abrir nuestra historia ♥
     </button>
   </header>
+
+  <section id="constelacion">
+    <div class="section-label">Nuestro pequeño universo</div>
+    <h2>Escrito en las estrellas</h2>
+    <div class="divider">✧ ♡ ✧</div>
+    <p class="intro">
+      Hay conexiones que parecen pequeñas coincidencias,
+      pero terminan convirtiéndose en algo extraordinario.
+    </p>
+
+    <div class="sky-map">
+      <svg viewBox="0 0 600 340" role="img"
+           aria-label="Constelación de estrellas conectadas">
+        <defs>
+          <filter id="glow">
+            <feGaussianBlur stdDeviation="4" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+        </defs>
+
+        <g fill="none" stroke="#9ebfe9" stroke-width="1.2"
+           stroke-dasharray="4 7" opacity=".8">
+          <path d="M90 170 L170 80 L270 120 L360 55 L440 145 L520 100"/>
+          <path d="M170 80 L205 230 L340 270 L440 145"/>
+          <path d="M270 120 L340 270 L520 100"/>
+        </g>
+
+        <g fill="#fff" filter="url(#glow)">
+          <circle cx="90" cy="170" r="4"/>
+          <circle cx="170" cy="80" r="5"/>
+          <circle cx="270" cy="120" r="4"/>
+          <circle cx="360" cy="55" r="5"/>
+          <circle cx="440" cy="145" r="6"/>
+          <circle cx="520" cy="100" r="4"/>
+          <circle cx="205" cy="230" r="4"/>
+          <circle cx="340" cy="270" r="5"/>
+        </g>
+
+        <g fill="#e16a7e" filter="url(#glow)">
+          <circle cx="440" cy="145" r="9"/>
+        </g>
+
+        <g fill="#dceaff" font-family="Georgia, serif" font-size="13">
+          <text x="70" y="195">El inicio</text>
+          <text x="140" y="58">Nosotros</text>
+          <text x="245" y="100">Momentos</text>
+          <text x="335" y="30">Recuerdos</text>
+          <text x="455" y="165">♥</text>
+          <text x="490" y="78">Siempre</text>
+          <text x="165" y="255">Aprender</text>
+          <text x="315" y="300">Juntos</text>
+        </g>
+      </svg>
+    </div>
+
+    <p class="constellation-note">
+      Dos caminos, un mismo cielo. ♡
+    </p>
+  </section>
 
   <section id="historia">
     <h2>Nuestra historia</h2>
@@ -525,67 +596,5 @@ footer {
   </script>
 
 </body>
-  
-<section id="constelacion">
-  <div class="section-label">Nuestro pequeño universo</div>
-  <h2>Escrito en las estrellas</h2>
-  <div class="divider">✧ ♡ ✧</div>
-  <p class="intro">
-    Hay conexiones que parecen pequeñas coincidencias,
-    pero terminan convirtiéndose en algo extraordinario.
-  </p>
-
-  <div class="sky-map">
-    <svg viewBox="0 0 600 340" role="img"
-         aria-label="Constelación de estrellas conectadas">
-      <defs>
-        <filter id="glow">
-          <feGaussianBlur stdDeviation="4" result="blur"/>
-          <feMerge>
-            <feMergeNode in="blur"/>
-            <feMergeNode in="SourceGraphic"/>
-          </feMerge>
-        </filter>
-      </defs>
-
-      <g fill="none" stroke="#9ebfe9" stroke-width="1.2"
-         stroke-dasharray="4 7" opacity=".8">
-        <path d="M90 170 L170 80 L270 120 L360 55 L440 145 L520 100"/>
-        <path d="M170 80 L205 230 L340 270 L440 145"/>
-        <path d="M270 120 L340 270 L520 100"/>
-      </g>
-
-      <g fill="#fff" filter="url(#glow)">
-        <circle cx="90" cy="170" r="4"/>
-        <circle cx="170" cy="80" r="5"/>
-        <circle cx="270" cy="120" r="4"/>
-        <circle cx="360" cy="55" r="5"/>
-        <circle cx="440" cy="145" r="6"/>
-        <circle cx="520" cy="100" r="4"/>
-        <circle cx="205" cy="230" r="4"/>
-        <circle cx="340" cy="270" r="5"/>
-      </g>
-
-      <g fill="#e16a7e" filter="url(#glow)">
-        <circle cx="440" cy="145" r="9"/>
-      </g>
-
-      <g fill="#dceaff" font-family="Georgia, serif" font-size="13">
-        <text x="70" y="195">El inicio</text>
-        <text x="140" y="58">Nosotros</text>
-        <text x="245" y="100">Momentos</text>
-        <text x="335" y="30">Recuerdos</text>
-        <text x="455" y="165">♥</text>
-        <text x="490" y="78">Siempre</text>
-        <text x="165" y="255">Aprender</text>
-        <text x="315" y="300">Juntos</text>
-      </g>
-    </svg>
-  </div>
-  <p class="constellation-note">
-    Dos caminos, un mismo cielo. ♡
-  </p>
-</section>
-
 </html>
 
